@@ -15,7 +15,7 @@ Marketing technologist with 11 years across **Advertising Operations** and email
 
 I completed certificates in **Data Science** and **Artificial Intelligence** at the University of Toronto (4.0 GPA in both) to understand the data behind every campaign, not just deliver it.
 
-I'm also the founder of **Cinderhawk Games**, where I'm directing **EXIOS**: a sci-fi real-time strategy game built in Godot. I lead the story, design and balance, with AI-assisted development for the code.
+I'm also developing **EXIOS**: a sci-fi real-time strategy game built in Godot. I lead the story, design and balance, with AI-assisted development for the code.
 
 ### `> ls ./projects`
 
