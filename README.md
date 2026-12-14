@@ -1,21 +1,18 @@
 <p align="center">
-  <img src="banner.svg" alt="Ketan Khanna: marketing automation, data science, game design" width="100%"/>
+  <img src="banner.svg" alt="Ketan Khanna: marketing automation, data science, advertising operations" width="100%"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Marketing_Automation-11_yrs-4cc9f0?style=for-the-badge&labelColor=060b18" alt="Marketing automation, 11 years"/>
   <img src="https://img.shields.io/badge/Advertising_Operations-Retail_media_·_Digital-8a5cf6?style=for-the-badge&labelColor=060b18" alt="Advertising Operations"/>
-  <img src="https://img.shields.io/badge/Data_Science-U_of_T_·_4.0_GPA-2b6cb0?style=for-the-badge&labelColor=060b18" alt="Data science, U of T, 4.0 GPA"/>
-  <img src="https://img.shields.io/badge/Now_building-EXIOS-ff8a3d?style=for-the-badge&labelColor=060b18" alt="Now building EXIOS"/>
+  <img src="https://img.shields.io/badge/Data_Science-U_of_T-2b6cb0?style=for-the-badge&labelColor=060b18" alt="Data science, U of T"/>
 </p>
 
 ### `> whoami`
 
 Marketing technologist with 11 years across **Advertising Operations** and email and lifecycle marketing. On the advertising side I ran retail media and digital ad operations at scale: over 1,000 campaigns and $20MM in managed spend across retail media, automotive and media. Today I build and deploy campaigns in **Adobe Campaign** in financial services.
 
-I completed certificates in **Data Science** and **Artificial Intelligence** at the University of Toronto (4.0 GPA in both) to understand the data behind every campaign, not just deliver it.
-
-I'm also developing **EXIOS**: a sci-fi real-time strategy game built in Godot. I lead the story, design and balance, with AI-assisted development for the code.
+I completed certificates in **Data Science** and **Artificial Intelligence** at the University of Toronto to understand the data behind every campaign, not just deliver it.
 
 ### `> ls ./projects`
 
@@ -58,14 +55,12 @@ I'm also developing **EXIOS**: a sci-fi real-time strategy game built in Godot. 
   <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/>
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
-  <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="Godot"/>
 </p>
 
 ### `> status`
 
 ```text
-[■■■■■■■■■■] day job ........ deploying campaigns, 3-4 a week
-[■■■■■■■□□□] EXIOS .......... Act 1 in progress
+[■■■■■■■■■■] day job ........ deploying campaigns, 4-8 a week
 [■■■■□□□□□□] portfolio ...... you're looking at it
 [■■■■■■■■■■] coffee ......... critical dependency
 ```
