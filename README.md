@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Ketan Khanna: marketing automation, data science, advertising operations" width="100%"/>
+  <img src="banner.svg" alt="Ketan Khanna: marketing automation, data science, game design" width="100%"/>
 </p>
 
 <p align="center">
@@ -55,6 +55,7 @@ I completed certificates in **Data Science** and **Artificial Intelligence** at 
   <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/>
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="Godot"/>
 </p>
 
 ### `> status`
